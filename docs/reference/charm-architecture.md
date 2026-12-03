@@ -43,7 +43,7 @@ The Maubot charm deploys a container named `maubot` with the following Pebble la
 
 ## OCI images
 
-We use [Rockcraft](https://canonical-rockcraft.readthedocs-hosted.com/en/latest/)
+We use [Rockcraft](https://ubuntu.com/containers/rockcraft/docs/1/)
 to build OCI Image for Maubot.
 The image is defined in [Maubot rock](https://github.com/canonical/maubot-operator/tree/main/maubot_rock) and is published to [Charmhub](https://charmhub.io/), the official repository
 of charms.
